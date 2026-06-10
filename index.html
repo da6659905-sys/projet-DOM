@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+
+    <form id="noteform">
+
+    <div class="mb-3">
+      <label>matière</label>
+      <input type="text" id="matiere">
+    </div>
+    <div class="mb-3">
+      <label>note de devoir</label>
+      <input type="number" id="devoir">
+    </div>
+    <div class="mb-3">
+      <label>note de l'examen</label>
+      <input type="number" id="examen">
+    </div>
+    
+    <button type="submit" class="btn btn-primary">ajouter</button>
+  
+</form>
+<table class="table">
+  <thead>
+    <tr>
+      <th scope="col">matière</th>
+      <th scope="col">note du devoir</th>
+      <th scope="col">note de l'examen</th>
+      <th scope="col">note moyenne</th>
+      <th scope="col">Appréciation</th>
+    </tr>
+  </thead>
+  <tbody id="montableau">
+    
+  </tbody>
+</table>
+    
+    <script src="script.js"></script> 
+</body>
+</html>
